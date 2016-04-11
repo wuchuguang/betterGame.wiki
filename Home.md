@@ -2,3 +2,5 @@
 --------------------------------
 开发心得可以单页写在<a href="https://github.com/wuchuguang/betterGame/wiki">wiki</a>上
 --------------------------------
+通用（常用）未实现需求，请写在<a style="color:red;font-size:20px;" href="https://github.com/wuchuguang/betterGame/issues">issues</a>上，欢迎大家参与研发
+--------------------------------
