@@ -1,1 +1,1 @@
-使用问题、BUG，请提交<a style="color:red;font-size:20px;" href="https://github.com/wuchuguang/betterGame/issues">issues</a>
+开发过程中出现的问题、BUG，请提交<a style="color:red;font-size:20px;" href="https://github.com/wuchuguang/betterGame/issues">issues</a>
